@@ -31,11 +31,11 @@ Please contact us!
 
 Thank you!
 
-* team member name and email
-* team member name and email
-* team member name and email
-* team member name and email
-* team member name and email
+* Bernardo Brandão - up202207939@up.pt
+* Francisco Araújo - up201806326@up.pt
+* Heitor Brandão - up202300401@up.pt
+* Micael Rotaru - up20230369@up.pt
+* Sandro Sousa - up202306979@up.pt
 
 ---
 ## Business Modelling
