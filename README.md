@@ -1,10 +1,10 @@
 <!-- README.md for LEIC-ES-2023-24 -->
 
-# _[your product name]_ Development Report
+# _EduBuddies_ Development Report
 
-Welcome to the documentation pages of _[your product name]_!
+Welcome to the documentation pages of _[EduBuddies]_!
 
-This Software Development Report, tailored for LEIC-ES-2024-25, provides comprehensive details about _[your product name]_, from high-level vision to low-level implementation decisions. It’s organised by the following activities. 
+This Software Development Report, tailored for LEIC-ES-2024-25, provides comprehensive details about _[EduBuddies]_, from high-level vision to low-level implementation decisions. It’s organised by the following activities. 
 
 * [Business modeling](#Business-Modelling) 
   * [Product Vision](#Product-Vision)
