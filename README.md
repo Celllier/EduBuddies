@@ -2,9 +2,9 @@
 
 # _EduBuddies_ Development Report
 
-Welcome to the documentation pages of _[EduBuddies]_!
+Welcome to the documentation pages of _EduBuddies_!
 
-This Software Development Report, tailored for LEIC-ES-2024-25, provides comprehensive details about _[EduBuddies]_, from high-level vision to low-level implementation decisions. It’s organised by the following activities. 
+This Software Development Report, tailored for LEIC-ES-2024-25, provides comprehensive details about _EduBuddies_, from high-level vision to low-level implementation decisions. It’s organised by the following activities. 
 
 * [Business modeling](#Business-Modelling) 
   * [Product Vision](#Product-Vision)
