@@ -75,7 +75,16 @@ Indicate an  initial/tentative list of high-level features - high-level capabili
 Optionally, indicate an initial/tentative list of assumptions that you are doing about the app and dependencies of the app to other systems.
 -->
 
+- Create Group - Users can create a study group based on their preferences.
+- Join Group - Users can browse and join available groups.
+- Study Matching System – The app suggests groups based on subjects and preferences.
+- Group Visualization - A time-table displays the user's active groups.
+- Profile Customization - Users can create and edit their profiles to select study preferences.
+- Group Notifications - Users receive reminders when a study group session is about to start.
+
 ### Elevator Pitch
+Students often struggle with both academic challenges and finding study partners. EduBuddies makes studying easier and more social by connecting you with like-minded peers in a welcoming community. With just one click, you can join a study group tailored to your interests, collaborate, and succeed together. EduBuddies makes studying not only easier but also more engaging and social.
+
 <!-- 
 Draft a small text to help you quickly introduce and describe your product in a short time (lift travel time ~90 seconds) and a few words (~800 characters), a technique usually known as elevator pitch.
 
