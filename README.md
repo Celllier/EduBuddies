@@ -12,6 +12,7 @@ This Software Development Report, tailored for LEIC-ES-2024-25, provides compreh
   * [Elevator Pitch](#Elevator-pitch)
 * [Requirements](#Requirements)
   * [User stories](#User-stories)
+  * [User Stories Effort](#User-Stories-Effort)
   * [Domain model](#Domain-model)
 * [Architecture and Design](#Architecture-And-Design)
   * [Logical architecture](#Logical-Architecture)
@@ -124,6 +125,304 @@ For each user story you should write also the acceptance tests (textually in [Gh
 At the end, it is good to add a rough indication of the value of the user story to the customers (e.g. [MoSCoW](https://en.wikipedia.org/wiki/MoSCoW_method) method) and the team should add an estimation of the effort to implement it, for example, using points in a kind-of-a Fibonnacci scale (1,2,3,5,8,13,20,40, no idea).
 
 -->
+#### Story #1
+
+- As a student, I want to create a new study session so that other students can join and we can collaborate on a topic. 
+
+  #### User interface mock-up
+  ![Create Study Session](./images/Personal%20Schedule.png)
+
+  ![Create Study Session](./images/Create%20study%20session.png)
+
+  #### Acceptance tests
+
+  ```Gherkin
+  Scenario: Accessing the Study Session Creation Page
+    Given I am on the schedule screen
+    When I click the plus button,
+    Then I should be directed to a form to create a new session.
+  ```
+
+  ```Gherkin
+  Scenario: Submitting the Study Session
+    Given I have filled in all the required details,
+    When I click the "Criar" button,
+    Then the session should be successfully created and added to the schedule.
+  ```
+
+#### Story #2
+
+- As a student, I want to view all available study sessions so that I can choose the ones that best suit my needs.
+
+  #### User interface mock-up
+
+
+  #### Acceptance tests
+
+  ```Gherkin
+
+  ```
+
+#### Story #3
+
+- As a student with an account, I want to see a schedule with my joined appointments so that I can keep track of my upcoming study sessions.
+
+  #### User interface mock-up
+  ![Personal Schedule](./images/Personal%20Schedule%20-%20Last%20Week.png)
+  ![Personal Schedule](./images/Personal%20Schedule.png)
+  ![Personal Schedule](./images/Personal%20Schedule%20-%20Next%20Week.png)
+
+  #### Acceptance tests
+
+  ```Gherkin
+  Scenario: Accessing the Schedule Page
+    Given I am logged into my account,
+    When I navigate to the "My Schedule" section,
+    Then I should see a list or week view of my upcoming study sessions.
+  ```
+
+  ```Gherkin
+  Scenario: Acessing the different weeks
+    Given I am logged into my account and I am in the current week view,
+    When I drag the schecule to left or right,
+    Then I should see a week view of last week or next week sessions, respectively.
+  ```
+
+#### Story #4
+
+- As a study session creator, I want to specify the curricular unit, location, and time when creating a study session so that participants know the details in advance.
+
+  #### User interface mock-up
+  ![Create Study Session Details](./images/Create%20study%20session%20-%20New%20discipline.png)
+  ![Create Study Session Details](./images/Create%20study%20session%20-%20Choose%20course.png)
+  ![Create Study Session Details](./images/Create%20study%20session%20-%20Choose%20course%20-%20add%20course.png)
+  ![Create Study Session Details](./images/Create%20study%20session%20-%20Choose%20Time.png)
+  ![Create Study Session Details](./images/Create%20study%20session%20-%20Choose%20day.png)
+  ![Create Study Session Details](./images/Create%20study%20session%20-%20Regularity.png)
+  ![Create Study Session Details](./images/Create%20study%20session%20-%20Choose%20color.png)
+
+  #### Acceptance tests
+
+  ```Gherkin
+  Scenario: Accessing the Study Session Creation Page
+    Given I am logged into my account,
+    When I navigate to the "Create Study Session" option,
+    Then I should be directed to a form where I can input session details.
+  ```
+  ```Gherkin
+  Scenario: Entering the Curricular Unit
+    Given I am on the study session creation form,
+    When I select a curricular unit from a list or enter it manually,
+    Then I should be directed to a form where I can input session details.
+  ```
+  ```Gherkin
+  Scenario: Entering the Location
+    Given I am on the study session creation form,
+    When I enter a location (e.g., library, classroom, online link),
+    Then the location should be saved and displayed in the session details.
+  ```
+  ```Gherkin
+  Scenario: Entering the Time
+    Given I am on the study session creation form,
+    When I select a date and time for the session,
+    Then the selected time should be saved and displayed in the session details.
+  ```
+  ```Gherkin
+  Scenario: Validating Required Fields
+    Given I am on the study session creation form,
+    When I try to submit the form without specifying a curricular unit, location, or time,
+    Then I should see an error message prompting me to complete the missing fields.
+  ```
+
+#### Story #5
+
+- As a student, I want to view details of a study session before joining so that I understand its purpose, location, and participants. 
+
+  #### User interface mock-up
+
+
+  #### Acceptance tests
+
+  ```Gherkin
+
+  ```
+
+#### Story #6
+
+- As a student, I want to search for study sessions by curricular unit, time, or location so that I can find relevant study groups to join.
+
+  #### User interface mock-up
+
+
+  #### Acceptance tests
+
+  ```Gherkin
+
+  ```
+
+#### Story #7
+
+- As a student with an account, I want to filter my schedule by time, location, or curricular unit, so that I can easily find specific study sessions. 
+
+  #### User interface mock-up
+
+
+  #### Acceptance tests
+
+  ```Gherkin
+
+  ```
+
+#### Story #8
+
+- As a student, I want to create a profile with my curricular units and year so that I can receive relevant study session recommendations.
+
+  #### User interface mock-up
+
+
+  #### Acceptance tests
+
+  ```Gherkin
+
+  ```
+
+#### Story #9
+
+- As a student with an account, I want to update my profile information so that my study interests and availability remain accurate. 
+
+  #### User interface mock-up
+
+
+  #### Acceptance tests
+
+  ```Gherkin
+
+  ```
+
+#### Story #10
+
+- As a student, I want to see who has already joined a study session so that I can decide if I want to participate based on the group composition. 
+
+  #### User interface mock-up
+
+
+  #### Acceptance tests
+
+  ```Gherkin
+
+  ```
+
+#### Story #11
+
+- As a student, I want to leave a study session if I can no longer attend so that I don’t occupy a slot that other person could use. 
+
+  #### User interface mock-up
+
+
+  #### Acceptance tests
+
+  ```Gherkin
+
+  ```
+#### Story #12
+
+- As a study session creator, I want to cancel a session if the minimum number of participants is not met so that I can use my time more effectively. 
+
+  #### User interface mock-up
+
+
+  #### Acceptance tests
+
+  ```Gherkin
+
+  ```
+
+#### Story #13
+
+- As a study session creator, I want to receive notifications when a student from my created study session has decided to leave , so that i can adjust my schedule based on that. 
+
+  #### User interface mock-up
+
+
+  #### Acceptance tests
+
+  ```Gherkin
+
+  ```
+
+#### Story #14
+
+- As a study session creator, I want to limit the number of participants in my study session so that the group remains manageable. 
+
+  #### User interface mock-up
+
+
+  #### Acceptance tests
+
+  ```Gherkin
+
+  ```
+
+#### Story #15
+
+- As a student, I want to receive reminders before my scheduled study sessions so that I don’t forget them. 
+
+  #### User interface mock-up
+
+
+  #### Acceptance tests
+
+  ```Gherkin
+
+  ```
+
+#### Story #16
+
+- As a student, I want to invite specific classmates to a private study session so that I can collaborate with people I trust. 
+
+  #### User interface mock-up
+
+
+  #### Acceptance tests
+
+  ```Gherkin
+
+  ```
+
+#### Story #17
+
+- As a student, I want to receive notifications when a new study session is created for a subject I am enrolled in so that I don’t miss relevant opportunities.
+
+  #### User interface mock-up
+
+
+  #### Acceptance tests
+
+  ```Gherkin
+
+  ```
+
+### User Stories Effort
+
+| Story | Effort |
+| :---: | :----: |
+| **#1** | 8      |
+| **#2** | 13      |
+| **#3** | 8      |
+| **#4** | 5      |
+| **#5** | 3      |
+| **#6** | 8      |
+| **#7** | 8      |
+| **#8** | 8      |
+| **#9** | 5      |
+| **#10** | 2      |
+| **#11** | 3      |
+| **#12** | 2      |
+| **#13** | 5      |
+| **#14** | 1      |
+| **#15** | 5      |
+| **#16** | 8      |
+| **#17** | 13      |
 
 ### Domain model
 
