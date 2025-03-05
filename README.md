@@ -12,7 +12,7 @@ This Software Development Report, tailored for LEIC-ES-2024-25, provides compreh
   * [Elevator Pitch](#Elevator-pitch)
 * [Requirements](#Requirements)
   * [User stories](#User-stories)
-  * [User Stories Effort](#User-Stories-Effort)
+  * [User Stories Effort and Value](#User-Stories-Effort-and-Value)
   * [Domain model](#Domain-model)
 * [Architecture and Design](#Architecture-And-Design)
   * [Logical architecture](#Logical-Architecture)
@@ -402,27 +402,27 @@ At the end, it is good to add a rough indication of the value of the user story 
 
   ```
 
-### User Stories Effort
+### User Stories Effort and Value
 
-| Story | Effort |
-| :---: | :----: |
-| **#1** | 8      |
-| **#2** | 13      |
-| **#3** | 8      |
-| **#4** | 5      |
-| **#5** | 3      |
-| **#6** | 8      |
-| **#7** | 8      |
-| **#8** | 8      |
-| **#9** | 5      |
-| **#10** | 2      |
-| **#11** | 3      |
-| **#12** | 2      |
-| **#13** | 5      |
-| **#14** | 1      |
-| **#15** | 5      |
-| **#16** | 8      |
-| **#17** | 13      |
+| Story | Effort | Value |
+| :---: | :----: | :----: |
+| [**#1**](#Story-#1) | 8      | `Must have` |
+| [**#2**](#Story-#2) | 13      | `Must have` |
+| [**#3**](#Story-#3) | 8      | `Must have` |
+| [**#4**](#Story-#4) | 5      | `Must have` |
+| [**#5**](#Story-#5) | 3      | `Must have` |
+| [**#6**](#Story-#6) | 8      | `Should have` |
+| [**#7**](#Story-#7) | 8      | `Should have` |
+| [**#8**](#Story-#8) | 8      | `Must have` |
+| [**#9**](#Story-#9) | 5      | `Must have` |
+| [**#10**](#Story-#10) | 2      | `Could have` |
+| [**#11**](#Story-#11) | 3      | `Must have` |
+| [**#12**](#Story-#12) | 2      | `Must have` |
+| [**#13**](#Story-#13) | 5      | `Should have` |
+| [**#14**](#Story-#14) | 1      | `Should have` |
+| [**#15**](#Story-#15) | 5      | `Should have` |
+| [**#16**](#Story-#16) | 8      | `Could have` |
+| [**#17**](#Story-#17) | 13      | `Could have` |
 
 ### Domain model
 
