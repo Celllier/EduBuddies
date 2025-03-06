@@ -424,6 +424,10 @@ At the end, it is good to add a rough indication of the value of the user story 
 | [**#16**](#Story-16) | 8      | `Could have` |
 | [**#17**](#Story-17) | 13      | `Could have` |
 
+#### Figma FLow
+
+- https://www.figma.com/proto/71thlLEwVQuNIaCjHgNcMZ/EduBuddies?node-id=0-1&p=f&t=8FiM7acJm5OUcWi0-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A3
+
 ### Domain model
 
 <!-- 

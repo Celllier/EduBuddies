@@ -1,0 +1,46 @@
+@startuml
+
+class User {
+    +userId: int
+    +name: String
+    +email: String
+    +year: Integer
+    +curricularUnits: List<CurricularUnit>
+    +appointments: List<Appointment>
+    +notifications: List<Notification>
+}
+
+class Appointment {
+    +appointmentId: int
+    +date: Date
+    +time: Time
+    +location: String
+    +curricularUnit: CurricularUnit
+    +participants: List<User>
+    +createdBy: User
+}
+
+class CurricularUnit {
+    +unitCode: int
+    +unitName: String
+    +students: List<User>
+}
+
+class Notification {
+    +notificationId: int
+    +message: String
+    +sentTime: Date
+    +recipient: User
+    +appointment: Appointment
+}
+
+' Define the relationships between entities
+User "*" -- "*" Appointment : "has"
+User "1" *-- "*" Notification : "Receives"
+User "*" -- "*" CurricularUnit : "has"
+
+Appointment "*" --* "1" CurricularUnit : "has"
+
+Appointment "1" *-- "1" Notification : "has"
+
+@enduml

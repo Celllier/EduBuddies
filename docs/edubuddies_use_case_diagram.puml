@@ -1,0 +1,31 @@
+@startuml
+left to right direction
+actor "Guest Student" as Guest
+actor "Registered Student" as Registered
+
+Registered --|> Guest
+
+rectangle "EduBuddies App" {
+    (View Available Study Appointments) as UC1
+    (Search for Study Appointments) as UC2
+    (Create a Study Appointment) as UC3
+    (Receive Study Notifications) as UC4
+    (Join a Study Appointment) as UC5
+    (View My Scheduled Appointments) as UC6
+
+    Guest --> UC1
+    Guest --> UC2
+
+    Registered --> UC3
+    Registered --> UC4
+    Registered --> UC5
+    Registered --> UC6
+
+    UC2 --> (Filter by Curricular Units) : <<extend>>
+    UC2 --> (Filter by Time/Location) : <<extend>>
+    UC2 --> (Filter by People Joined) : <<extend>>
+
+    UC3 --> (Notify Interested Students) : <<include>>
+    UC4 --> (Notify Based on Preferences) : <<include>>
+}
+@enduml
