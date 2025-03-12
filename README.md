@@ -287,11 +287,40 @@ At the end, it is good to add a rough indication of the value of the user story 
 
   #### User interface mock-up
 
+  <div style="width: 100%; overflow-x: auto; white-space: nowrap;">
+    <img src="./images/Search study sessions.png" height="800" style="margin-right: 10px;">
+    <img src="./images/Search results study sessions.png" height="800" >
+  </div>
+
 
   #### Acceptance tests
 
   ```Gherkin
+  Scenario: Searching by Curricular Unit
+    Given I am on the search page,
+    When I enter a curricular unit in the search bar,
+    Then I should see a list of study sessions related to that curricular unit.
+  ```
 
+  ```Gherkin
+  Scenario: Searching by Time
+    Given I am on the search page,
+    When I enter a specific time or time range in the search bar,
+    Then I should see a list of study sessions scheduled for that time or within that time range.
+  ```
+
+  ```Gherkin
+  Scenario: Searching by Location
+    Given I am on the search page,
+    When I enter a location in the search bar,
+    Then I should see a list of study sessions taking place at that location.
+  ```
+
+  ```Gherkin
+  Scenario: Combining Search Filters
+    Given I am on the search page,
+    When I enter a curricular unit, time, and location in the search bar,
+    Then I should see a list of study sessions that match all the specified criteria.
   ```
 
 #### Story #7
