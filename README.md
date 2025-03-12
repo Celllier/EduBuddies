@@ -130,9 +130,11 @@ At the end, it is good to add a rough indication of the value of the user story 
 - As a student, I want to create a new study session so that other students can join and we can collaborate on a topic. 
 
   #### User interface mock-up
-  ![Create Study Session](./images/Personal%20Schedule.png)
 
-  ![Create Study Session](./images/Create%20study%20session.png)
+  <div style="width: 100%; overflow-x: auto; white-space: nowrap;">
+    <img src="./images/Personal%20Schedule.png" height="800" style="margin-right: 10px;">
+    <img src="./images/Create%20study%20session.png" height="800">
+  </div>
 
   #### Acceptance tests
 
@@ -168,9 +170,12 @@ At the end, it is good to add a rough indication of the value of the user story 
 - As a student with an account, I want to see a schedule with my joined appointments so that I can keep track of my upcoming study sessions.
 
   #### User interface mock-up
-  ![Personal Schedule](./images/Personal%20Schedule%20-%20Last%20Week.png)
-  ![Personal Schedule](./images/Personal%20Schedule.png)
-  ![Personal Schedule](./images/Personal%20Schedule%20-%20Next%20Week.png)
+
+  <div style="width: 100%; overflow-x: auto; white-space: nowrap;">
+    <img src="./images/Personal%20Schedule%20-%20Last%20Week.png" height="800" style="margin-right: 10px;">
+    <img src="./images/Personal%20Schedule.png" height="800" style="margin-right: 10px;">
+    <img src="./images/Personal%20Schedule%20-%20Next%20Week.png" height="800">
+  </div>
 
   #### Acceptance tests
 
@@ -193,13 +198,16 @@ At the end, it is good to add a rough indication of the value of the user story 
 - As a study session creator, I want to specify the curricular unit, location, and time when creating a study session so that participants know the details in advance.
 
   #### User interface mock-up
-  ![Create Study Session Details](./images/Create%20study%20session%20-%20New%20discipline.png)
-  ![Create Study Session Details](./images/Create%20study%20session%20-%20Choose%20course.png)
-  ![Create Study Session Details](./images/Create%20study%20session%20-%20Choose%20course%20-%20add%20course.png)
-  ![Create Study Session Details](./images/Create%20study%20session%20-%20Choose%20Time.png)
-  ![Create Study Session Details](./images/Create%20study%20session%20-%20Choose%20day.png)
-  ![Create Study Session Details](./images/Create%20study%20session%20-%20Regularity.png)
-  ![Create Study Session Details](./images/Create%20study%20session%20-%20Choose%20color.png)
+
+  <div style="width: 100%; overflow-x: auto; white-space: nowrap;">
+    <img src="./images/Create%20study%20session%20-%20New%20discipline.png" height="800" style="margin-right: 10px;">
+    <img src="./images/Create%20study%20session%20-%20Choose%20course.png" height="800" style="margin-right: 10px;">
+    <img src="./images/Create%20study%20session%20-%20Choose%20course%20-%20add%20course.png" height="800" style="margin-right: 10px;">
+    <img src="./images/Create%20study%20session%20-%20Choose%20Time.png" height="800" style="margin-right: 10px;">
+    <img src="./images/Create%20study%20session%20-%20Choose%20day.png" height="800" style="margin-right: 10px;">
+    <img src="./images/Create%20study%20session%20-%20Regularity.png" height="800" style="margin-right: 10px;">
+    <img src="./images/Create%20study%20session%20-%20Choose%20color.png" height="800">
+  </div>
 
   #### Acceptance tests
 
