@@ -240,11 +240,37 @@ At the end, it is good to add a rough indication of the value of the user story 
 
   #### User interface mock-up
 
+  <div style="width: 100%; overflow-x: auto; white-space: nowrap;">
+    <img src="./images/Details on study session - example 1.png" height="800" style="margin-right: 10px;">
+    <img src="./images/Details on study session - example 2.png" height="800" >
+  </div>
+
 
   #### Acceptance tests
 
   ```Gherkin
+  Scenario: Viewing Study Session Details
+    Given I am on the list of available study sessions,
+    When I click on a study session,
+    Then I should see the details of the study session including its purpose, location, and participants.
+  ```
 
+  ```Gherkin
+  Scenario: Viewing Study Session Purpose
+    Given I am viewing the details of a study session,
+    Then I should see the purpose of the study session.
+  ```
+
+  ```Gherkin
+  Scenario: Viewing Study Session Location
+    Given I am viewing the details of a study session,
+    Then I should see the location of the study session.
+  ```
+
+  ```Gherkin
+  Scenario: Viewing Study Session Participants
+    Given I am viewing the details of a study session,
+    Then I should see the participants of the study session.
   ```
 
 #### Story #6
