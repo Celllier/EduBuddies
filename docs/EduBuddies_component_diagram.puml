@@ -1,9 +1,9 @@
 @startuml
-package "User Workstation" {
+node "User Workstation" {
     [User Interface]
 }
 
-package "App Server" {
+node "App Server" {
     [FlutterFlow]
     [Study Session Management]
     [Notification System]
@@ -14,7 +14,7 @@ package "App Server" {
     [FlutterFlow] --> [Search and Filter]
 }
 
-package "Firebase" {
+node "Firebase" {
     [Database]
     [Authentication]
     [FlutterFlow] --> [Database]
