@@ -1,0 +1,24 @@
+@startuml
+package "User Workstation" {
+    [User Interface]
+}
+
+package "App Server" {
+    [FlutterFlow]
+    [Study Session Management]
+    [Notification System]
+    [Search and Filter]
+    [User Interface] --> [FlutterFlow]
+    [FlutterFlow] --> [Study Session Management] 
+    [FlutterFlow] --> [Notification System]
+    [FlutterFlow] --> [Search and Filter]
+}
+
+package "Firebase" {
+    [Database]
+    [Authentication]
+    [FlutterFlow] --> [Database]
+    [FlutterFlow] --> [Authentication]
+}
+
+@enduml
