@@ -532,7 +532,7 @@ Example of _UML package diagram_ showing a _logical view_ of the Eletronic Ticke
 
 ![image](https://github.com/user-attachments/assets/a125f141-ce8a-40df-8179-8a3f34057440)
 
-As the image shows the user interface connects to the Flutterflow application which uses Firebase to handle the storage of the database and the authentication system, Flutterflow then utilizes some directed implemented systems such as the Study Session Management, Notification System, Search and Filter.  
+As shown in the diagram, the User Interface connects to the FlutterFlow application, which interacts with Firebase for database storage and authentication. FlutterFlow also utilizes several systems, including Study Session Management, Notification System, and Search and Filter, to provide directed functionality.
 
 
 
