@@ -526,6 +526,10 @@ Example of _UML package diagram_ showing a _logical view_ of the Eletronic Ticke
 
 ![LogicalView](https://user-images.githubusercontent.com/9655877/160585416-b1278ad7-18d7-463c-b8c6-afa4f7ac7639.png)
 -->
+The User interacts with the application via the *User Interface*. 
+The *Business Logic* manages the User's data and integrates external services like Sigarra to fetch curricular unit information.
+The *Database* layer handles data storing and fetching, interacting with Firebase.
+![alt text](docs/eduBuddiesPackage.drawio.png)
 
 
 ### Physical architecture
