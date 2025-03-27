@@ -133,15 +133,8 @@ The user stories can be found in detail on the Issues tab and on the Scrum board
 
 ### Domain model
 
-<!-- 
-To better understand the context of the software system, it is useful to have a simple UML class diagram with all and only the key concepts (names, attributes) and relationships involved of the problem domain addressed by your app. 
-Also provide a short textual description of each concept (domain class). 
+![alt text](docs/docs_images/edubuddies_domain_model.png)
 
-Example:
- <p align="center" justify="center">
-  <img src="https://github.com/FEUP-LEIC-ES-2022-23/templates/blob/main/images/DomainModel.png"/>
-</p>
--->
 
 
 ## Architecture and Design
@@ -169,7 +162,8 @@ Example of _UML package diagram_ showing a _logical view_ of the Eletronic Ticke
 The User interacts with the application via the *User Interface*. 
 The *Business Logic* manages the User's data and integrates external services like Sigarra to fetch curricular unit information.
 The *Database* layer handles data storing and fetching, interacting with Firebase.
-![alt text](docs/eduBuddiesPackage.drawio.png)
+
+![alt text](docs/docs_images/eduBuddiesPackage.drawio.png)
 
 
 ### Physical architecture
