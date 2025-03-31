@@ -127,15 +127,17 @@ At the end, it is good to add a rough indication of the value of the user story 
 -->
 The user stories can be found in detail on the Issues tab and on the Scrum board on Projects tab.
 
-#### Figma FLow
+#### Figma Flow
 
 - https://www.figma.com/proto/71thlLEwVQuNIaCjHgNcMZ/EduBuddies?node-id=0-1&p=f&t=8FiM7acJm5OUcWi0-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A3
 
 ### Domain model
-
-![alt text](docs/docs_images/edubuddies_domain_model.png)
-
-
+EduBuddies allows Users to sign up and personalize their profiles by selecting a name, email, university year, and preferred Curricular Units.
+With our app, Users can create and join multiple Appointments, specifying the date, time, and location for each session, for a given Curricular Unit.
+To ensure participants never miss an event, EduBuddies sends Notifications as reminders when an Appointment is approaching.
+<p align="center">
+  <img src="docs/docs_images/edubuddies_domain_model.png" alt="EduBuddies Domain Model">
+</p>
 
 ## Architecture and Design
 <!--
@@ -163,18 +165,30 @@ The User interacts with the application via the *User Interface*.
 The *Business Logic* manages the User's data and integrates external services like Sigarra to fetch curricular unit information.
 The *Database* layer handles data storing and fetching, interacting with Firebase.
 
-![alt text](docs/docs_images/eduBuddiesPackage.drawio.png)
-
+<p align="center">
+  <img src="docs/docs_images/eduBuddiesPackage.drawio.png" alt="EduBuddies Package Diagram">
+</p>
 
 ### Physical architecture
 
-![image](https://github.com/user-attachments/assets/a125f141-ce8a-40df-8179-8a3f34057440)
-
 As shown in the diagram, the User Interface connects to the FlutterFlow application, which interacts with Firebase for database storage and authentication. FlutterFlow also utilizes several systems, including Study Session Management, Notification System, and Search and Filter, to provide directed functionality.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a125f141-ce8a-40df-8179-8a3f34057440" alt="EduBuddies Component Diagram">
+</p>
 
 
 
 ### Vertical prototype
+
+For our first release, the app is **partially functional**. The connection between **Firebase** and our app has been established, and the core logic for creating and displaying **Appointments/Events** in the **Personal Schedule** is in place.  
+
+However, several key features are still under development:  
+-  Authentication system  
+-  Joining Appointments/Events  
+-  Searching for Appointments/Events  
+-  Profile customization  
+-  Notification system 
 <!--
 To help on validating all the architectural, design and technological decisions made, we usually implement a vertical prototype, a thin vertical slice of the system integrating as much technologies we can.
 
