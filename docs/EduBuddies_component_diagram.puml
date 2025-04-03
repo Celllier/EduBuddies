@@ -4,7 +4,6 @@ node "Application" {
     [Study Session Management]
     [Notification System]
     [Search and Filter]
-    [User Interface] --> [FlutterFlow]
     [FlutterFlow] --> [Study Session Management] 
     [FlutterFlow] --> [Notification System]
     [FlutterFlow] --> [Search and Filter]
