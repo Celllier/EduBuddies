@@ -1,9 +1,5 @@
 @startuml
-node "User Workstation" {
-    [User Interface]
-}
-
-node "App Server" {
+node "Application" {
     [FlutterFlow]
     [Study Session Management]
     [Notification System]
