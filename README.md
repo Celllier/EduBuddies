@@ -174,7 +174,7 @@ The *Database* layer handles data storing and fetching, interacting with Firebas
 As shown in the diagram, the User Interface connects to the FlutterFlow application, which interacts with Firebase for database storage and authentication. FlutterFlow also utilizes several systems, including Study Session Management, Notification System, and Search and Filter, to provide directed functionality.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a125f141-ce8a-40df-8179-8a3f34057440" alt="EduBuddies Component Diagram">
+  <img src="docs/docs_images/edubuddies_component_diagram.png" alt="EduBuddies Component Diagram">
 </p>
 
 
