@@ -222,43 +222,44 @@ You can find below information and references related with the project managemen
 ### Sprint 0
 
 #### Goal
-  defining a solid project idea for the app, and a well-built basis in FlutterFlow.
-  
-#### Retrospective
-- Did well:
-  Great team dynamic for defining the vision of the app.
-  Well divided workload.
-  Great product backlog defining ...
-  which resulted in a good foundation and basis for the app building.
-  
-- Do differently:
-  ...
-  
-- Puzzles:
-  Working with Flutterflow.
+Define a solid project idea and build a strong foundation using FlutterFlow.
 
+#### Retrospective
+
+- **Did well**  
+  - Great team collaboration in defining the app vision;
+  - Well-divided workload;
+  - Clear and organized product backlog;
+  - Developed a strong base for app development;
+  
+- **Do differently**:
+  - ...
+  
+- **Puzzles**:
+  - Learning and adapting to working with FlutterFlow;
 
 <p align="center">
   <img src="docs/docs_images/sprint0_end.png" alt="Screenshot of sprint 0 end">
+ <p align="center">End of Sprint 0</p>
 </p>
 
 ### Sprint 1
 
 #### Goal
-Profile creation and, 
+General app value incrementation
 
 #### Restrospective
-- Did well:
-  Added great value to the app.
-  Great Flutteflow workflow
+- **Did well**:
+  - Delivered lots of features with high value to the app;
+  - Smooth and efficient FlutterFlow workflow;
   
 
-- Do differently:
-  be more mindfull of the deadline.
-  better feedback on feature implementations
+- **Do differently**:
+  - Be more mindfull of deadlines;
+  - Improving communication between team members;
 
-- Puzzles:
-  The process of canceling scheduled notifications, through Firebase cloud messaging.
+- **Puzzles**:
+  - Figuring out how to cancel scheduled notifications, through Firebase Cloud Messaging;
   
 ### Sprint 2
 
