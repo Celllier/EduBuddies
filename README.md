@@ -23,7 +23,6 @@ This Software Development Report, tailored for LEIC-ES-2024-25, provides compreh
   * [Sprint 1](#Sprint-1)
   * [Sprint 2](#Sprint-2)
   * [Sprint 3](#Sprint-3)
-  * [Sprint 4](#Sprint-4)
   * [Final Release](#Final-Release)
 
 Contributions are expected to be made exclusively by the initial team, but we may open them to the community, after the course, in all areas and topics: requirements, technologies, development, experimentation, testing, etc.
@@ -219,6 +218,23 @@ You can find below information and references related with the project managemen
 
 -->
 
+- **Backlog management:** [Project Board](https://github.com/orgs/LEIC-ES-2024-25/projects/55/views/1)
+- **Release management:**
+  - [sprint_0](https://github.com/LEIC-ES-2024-25/2LEIC15T4/releases/tag/sprint_0)
+
+#### Definitions:
+This is how our team defined if a user storie is ready or done.
+- **Ready:**
+  - The user story is in the Product Backlog.
+  - The user story has UI mockups.
+  - The user story has acceptance tests.
+  - The user story has effort, value and type.
+
+- **Done:**
+  - The acceptance tests pass.
+  - The implemented feature works correclty on a mobile phone.
+  - No known critical bugs.
+
 ### Sprint 0
 
 #### Goal
@@ -237,6 +253,7 @@ Define a solid project idea and build a strong foundation using FlutterFlow.
   
 - **Puzzles**:
   - Learning and adapting to working with FlutterFlow;
+<br>
 
 <p align="center">
   <img src="docs/docs_images/sprint0_end.png" alt="Screenshot of sprint 0 end">
@@ -246,7 +263,7 @@ Define a solid project idea and build a strong foundation using FlutterFlow.
 ### Sprint 1
 
 #### Goal
-General app value incrementation
+General app value incrementation.
 
 #### Restrospective
 - **Did well**:
@@ -255,17 +272,28 @@ General app value incrementation
   
 
 - **Do differently**:
+  - Overstipulation of team capacity, which lead to unfinished user stories;
   - Be more mindfull of deadlines;
   - Improving communication between team members;
 
 - **Puzzles**:
   - Figuring out how to cancel scheduled notifications, through Firebase Cloud Messaging;
   
+<br>
+
+<p align="center">
+  <img src="docs/docs_images/sprint1_beg.png" alt="Screenshot of sprint 1 beginning">
+ <p align="center">Beginning of Sprint 1</p>
+</p>
+
+<p align="center">
+  <img src="docs/docs_images/sprint1_end.png" alt="Screenshot of sprint 1 end">
+ <p align="center">End of Sprint 1</p>
+</p>
+
 ### Sprint 2
 
 ### Sprint 3
-
-### Sprint 4
 
 ### Final Release
 
