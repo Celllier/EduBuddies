@@ -221,6 +221,7 @@ You can find below information and references related with the project managemen
 - **Backlog management:** [Project Board](https://github.com/orgs/LEIC-ES-2024-25/projects/55/views/1)
 - **Release management:**
   - [sprint_0](https://github.com/LEIC-ES-2024-25/2LEIC15T4/releases/tag/sprint_0)
+  - [sprint_1](https://github.com/LEIC-ES-2024-25/2LEIC15T4/releases/tag/sprint_1)
 
 #### Definitions:
 This is how our team defined if a user storie is ready or done.
