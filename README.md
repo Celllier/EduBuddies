@@ -236,6 +236,14 @@ This is how our team defined if a user storie is ready or done.
   - The implemented feature works correclty on a mobile phone.
   - No known critical bugs.
 
+<br>
+
+This was the defined qualitative scale for the happiness meters.
+- ⭐️ **Excellent:** always available, very helpful, efficient, taking initiative, high quality of work.
+- 🙂 **Good:** always available, helpful, efficient, sometimes taking initiative, good quality of work.
+- 😐 **Okay:** teamwork problems happened, member not available enough, not helpful, contributions of poor quality.
+- ☹️ **Poor:** no communication so far, or not helping at all, or not contributed enough. 
+
 ### Sprint 0
 
 #### Goal
@@ -291,6 +299,14 @@ General app value incrementation.
   <img src="docs/docs_images/sprint1_end.png" alt="Screenshot of sprint 1 end">
  <p align="center">End of Sprint 1</p>
 </p>
+
+#### Happiness Meter
+
+<p align="center">
+  <img src="docs/docs_images/sprint1_hm.png" alt="Screenshot of sprint 1 Happiness meter">
+ <p align="center">Happiness meter of Sprint 1</p>
+</p>
+
 
 ### Sprint 2
 
