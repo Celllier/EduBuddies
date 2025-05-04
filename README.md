@@ -238,11 +238,6 @@ This is how our team defined if a user storie is ready or done.
 
 <br>
 
-This was the defined qualitative scale for the happiness meters.
-- ⭐️ **Excellent:** always available, very helpful, efficient, taking initiative, high quality of work.
-- 🙂 **Good:** always available, helpful, efficient, sometimes taking initiative, good quality of work.
-- 😐 **Okay:** teamwork problems happened, member not available enough, not helpful, contributions of poor quality.
-- ☹️ **Poor:** no communication so far, or not helping at all, or not contributed enough. 
 
 ### Sprint 0
 
@@ -309,6 +304,41 @@ General app value incrementation.
 
 
 ### Sprint 2
+
+#### Goal
+Development of extra features.
+
+#### Restrospective
+- **Did well**:
+  - Improved team communication (more team meetings were done);
+  - Delivered high-value features;
+
+- **Do differently**:
+  - Better planning for uncertainties and potencial setbacks;
+  - Avoid overpromissing on deliverables;
+
+- **How to improve**:
+  - In the next sprint, we will focus on a realistic planning. We will be more modest in estimating our delivery ability and will account for potential conflicts and unexpected issues.
+
+<br>
+
+<p align="center">
+  <img src="docs/docs_images/sprint2_beg.png" alt="Screenshot of sprint 2 beginning">
+ <p align="center">Beginning of Sprint 2</p>
+</p>
+
+<p align="center">
+  <img src="docs/docs_images/sprint2_end.png" alt="Screenshot of sprint 2 end">
+ <p align="center">End of Sprint 2</p>
+</p>
+
+
+#### Happiness Meter
+
+<p align="center">
+  <img src="docs/docs_images/sprint2_hm.png" alt="Screenshot of sprint 2 Happiness meter">
+ <p align="center">Happiness meter of Sprint 2</p>
+</p>
 
 ### Sprint 3
 
