@@ -222,6 +222,7 @@ You can find below information and references related with the project managemen
 - **Release management:**
   - [sprint_0](https://github.com/LEIC-ES-2024-25/2LEIC15T4/releases/tag/sprint_0)
   - [sprint_1](https://github.com/LEIC-ES-2024-25/2LEIC15T4/releases/tag/sprint_1)
+  - [sprint_2](https://github.com/LEIC-ES-2024-25/2LEIC15T4/releases/tag/sprint_2)
 
 #### Definitions:
 This is how our team defined if a user storie is ready or done.
