@@ -313,7 +313,8 @@ Development of extra features.
 - **Did well**:
   - Improved team communication (more team meetings were done);
   - Delivered high-value features;
-
+  - Everyone honored their commitments;
+    
 - **Do differently**:
   - Better planning for uncertainties and potencial setbacks;
   - Avoid overpromissing on deliverables;
