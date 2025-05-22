@@ -223,6 +223,8 @@ You can find below information and references related with the project managemen
   - [sprint_0](https://github.com/LEIC-ES-2024-25/2LEIC15T4/releases/tag/sprint_0)
   - [sprint_1](https://github.com/LEIC-ES-2024-25/2LEIC15T4/releases/tag/sprint_1)
   - [sprint_2](https://github.com/LEIC-ES-2024-25/2LEIC15T4/releases/tag/sprint_2)
+  - [sprint_3](https://github.com/LEIC-ES-2024-25/2LEIC15T4/releases/tag/sprint_3)
+
 
 #### Definitions:
 This is how our team defined if a user storie is ready or done.
@@ -239,110 +241,14 @@ This is how our team defined if a user storie is ready or done.
 
 <br>
 
-
-### Sprint 0
-
-#### Goal
-Define a solid project idea and build a strong foundation using FlutterFlow.
-
-#### Retrospective
-
-- **Did well**  
-  - Great team collaboration in defining the app vision;
-  - Well-divided workload;
-  - Clear and organized product backlog;
-  - Developed a strong base for app development;
-  
-- **Do differently**:
-  - ...
-  
-- **Puzzles**:
-  - Learning and adapting to working with FlutterFlow;
-<br>
-
-<p align="center">
-  <img src="docs/docs_images/sprint0_end.png" alt="Screenshot of sprint 0 end">
- <p align="center">End of Sprint 0</p>
-</p>
-
-### Sprint 1
-
-#### Goal
-General app value incrementation.
-
-#### Restrospective
-- **Did well**:
-  - Delivered lots of features with high value to the app;
-  - Smooth and efficient FlutterFlow workflow;
-  
-
-- **Do differently**:
-  - Overstipulation of team capacity, which lead to unfinished user stories;
-  - Be more mindfull of deadlines;
-  - Improving communication between team members;
-
-- **Puzzles**:
-  - Figuring out how to cancel scheduled notifications, through Firebase Cloud Messaging;
-  
-<br>
-
-<p align="center">
-  <img src="docs/docs_images/sprint1_beg.png" alt="Screenshot of sprint 1 beginning">
- <p align="center">Beginning of Sprint 1</p>
-</p>
-
-<p align="center">
-  <img src="docs/docs_images/sprint1_end.png" alt="Screenshot of sprint 1 end">
- <p align="center">End of Sprint 1</p>
-</p>
-
-#### Happiness Meter
-
-<p align="center">
-  <img src="docs/docs_images/sprint1_hm.png" alt="Screenshot of sprint 1 Happiness meter">
- <p align="center">Happiness meter of Sprint 1</p>
-</p>
+#### Sprints:
+- [sprint 0](/docs/sprints/sprint0.md) 
+- [sprint 1](/docs/sprints/sprint1.md) 
+- [sprint 2](/docs/sprints/sprint2.md) 
+- [sprint 3](/docs/sprints/sprint3.md) 
 
 
-### Sprint 2
 
-#### Goal
-Development of extra features.
-
-#### Restrospective
-- **Did well**:
-  - Improved team communication (more team meetings were done);
-  - Delivered high-value features;
-  - Everyone honored their commitments;
-    
-- **Do differently**:
-  - Better planning for uncertainties and potencial setbacks;
-  - Avoid overpromissing on deliverables;
-
-- **How to improve**:
-  - In the next sprint, we will focus on a realistic planning. We will be more modest in estimating our delivery ability and will account for potential conflicts and unexpected issues.
-
-<br>
-
-<p align="center">
-  <img src="docs/docs_images/sprint2_beg.png" alt="Screenshot of sprint 2 beginning">
- <p align="center">Beginning of Sprint 2</p>
-</p>
-
-<p align="center">
-  <img src="docs/docs_images/sprint2_end.png" alt="Screenshot of sprint 2 end">
- <p align="center">End of Sprint 2</p>
-</p>
-
-
-#### Happiness Meter
-
-<p align="center">
-  <img src="docs/docs_images/sprint2_hm.png" alt="Screenshot of sprint 2 Happiness meter">
- <p align="center">Happiness meter of Sprint 2</p>
-</p>
-
-### Sprint 3
 
 ### Final Release
 
